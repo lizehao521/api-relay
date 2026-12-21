@@ -68,3 +68,13 @@ docs/HANDOVER-*.md
 
 # 调试用 Node 二进制（本地复现 CI 用，不入库）
 node22/
+
+# ==== 2026-12-21 仓库卫生（A 阶段补漏）====
+# Node 发行包：32.4MB 二进制，历史误入库，已从 HEAD 移除（仅本地复现 CI 用）
+node22.zip
+# 调试期终端 dump / 测试输出快照：一次性过程物，不是交付物
+n22-*.txt
+*.txt.gz
+# 计数快照与写入探针：本地临时产物
+.writeprobe
+.write-probe

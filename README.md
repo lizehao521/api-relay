@@ -20,6 +20,15 @@
 
 ---
 
+## 参赛记录与提交包
+
+- **赛事**：2026 华为开发者大赛 · 智能体创新赛（区域赛）｜**提交**：2026-11-03｜**版本**：v1.13.0
+- **结果**：待公布（2026-12-25 记录）
+- **提交包**：本仓 [`submission/`](submission) —— 作品介绍 / 商业扩展 / 附属商业篇 PDF 与答辩文稿（`submission/ppt/`）、演示视频 `submission/video/api-relay-demo.mp4`（2:58）、CodeArts 使用证明（`submission/codearts_proof/`，42 会话 / 5.70 亿 tokens / 18 张截图）、评分对照自评（`submission/readme/`）、交互原型（`submission/design-proto/`）、竞品与产品策略（`submission/deliverables/`）
+- 提交包原始结构中的 `project/` 源码副本已剔除，**源码以本仓根目录为准**；原独立仓 `api-relay-v1.13.0` 于 2026-12-25 并入本仓
+
+---
+
 ## 1. 一条命令跑起来
 
 ```bash
